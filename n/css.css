@@ -1,22 +1,74 @@
-#main {
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+}
+
+/* Navbar styling */
+
+.navbar {
+
     display: flex;
+
+    justify-content: space-between;
+
     align-items: center;
-    justify-content: space-around;
-    background-color: lightblue;
-    padding: 10px;
-    margin: 10px;
-    border: 1px solid rgb(206, 93, 93);
+
+    background-color: #14213d;
+
+    padding: 20px 50px;
+
 }
 
-#main > div {
-    border: 1px solid rgb(206, 93, 93);
-    margin: 10px;
-    padding: 10px;
+/* Logo */
+
+.logo {
+    color: white;
+    font-size: 26px;
 }
 
-#about {
-    color: rgb(242, 44, 44);
-    background-color: yellow;
-    font-size: 40px;
-    text-align: center;
+.logo span {
+    color: #fca311;
 }
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+
+.nav-links a:hover {
+    color: #fca311;
+}
+
+/* Button */
+
+.nav-btn {
+    background-color: #fca311;
+    color: #14213d;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav-btn:hover {
+    background-color: white;
+}
+
