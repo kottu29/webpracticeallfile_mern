@@ -1,74 +1,88 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+/* Parent div */
+.card {
+    display: flex;/*child will be in one row*/
+    gap: 20px;/*child will be in one row gap*/
+    background-color: lightblue;
+    padding: 20px;
+    margin: 40px;
+    border: 4px solid blue;
+    border-radius: 12px;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6fa;
-}
-
-/* Navbar styling */
-
-.navbar {
-
-    display: flex;
-
-    justify-content: space-between;
-
-    align-items: center;
-
-    background-color: #14213d;
-
-    padding: 20px 50px;
-
-}
-
-/* Logo */
-
-.logo {
-    color: white;
-    font-size: 26px;
-}
-
-.logo span {
-    color: #fca311;
-}
-
-/* Navigation links */
-
-.nav-links {
-    display: flex;
-    gap: 30px;
-}
-
-.nav-links a {
-    color: white;
-    text-decoration: none;
-    font-size: 16px;
-    transition: 0.3s;
-}
-
-/* Hover effect */
-
-.nav-links a:hover {
-    color: #fca311;
-}
-
-/* Button */
-
-.nav-btn {
-    background-color: #fca311;
-    color: #14213d;
-    border: none;
-    padding: 12px 22px;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.nav-btn:hover {
+/* First child div */
+#card1 {
     background-color: white;
+    padding: 20px;
+    width: 50000px;
+    border: 20px solid green;
+    border-radius: 10px;
 }
 
+/* Second child div */
+#card2 {
+    background-color: lightyellow;
+    padding: 20px;
+    width: 200px;
+    border: 2px solid orange;
+    border-radius: 10px;
+}
+
+/* Heading */
+.card h2 {
+    color: rgb(85, 85, 90);
+}
+
+/* Paragraph */
+.card p {
+    color: gray;
+}
+
+/* Link */
+.card a {
+    color: red;
+    text-decoration: none;
+}
+.card a:hover{
+    color: red;
+    text-decoration: underline;
+}
+
+
+a:active {
+    color: red;
+    background-color: yellow;
+}
+
+
+a:visited {
+    color: purple;
+}
+
+a:focus {
+    outline: 3px solid rgb(40, 38, 34);
+    background-color: rgb(185, 185, 55);
+}
+
+
+
+input {
+    padding: 10px;
+    border: 2px solid rgb(44, 43, 43);
+}
+
+#password input:focus {
+    border: 2px solid rgb(12, 12, 13);
+    background-color: rgb(21, 21, 20);
+    outline: 2px solid rgb(240, 6, 25);
+    
+}
+
+
+
+input:focus {
+    outline-width: 3px;
+    outline-style: solid;
+    outline-color: blue;
+    outline-offset: 3px;
+}
